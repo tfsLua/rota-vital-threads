@@ -10,6 +10,9 @@
 *.yml text eol=lf
 *.yaml text eol=lf
 *.sh text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+Makefile text eol=lf
 *.bat text eol=crlf
 *.cmd text eol=crlf
 *.pdf binary
@@ -17,4 +20,3 @@
 
 # O Maven Wrapper precisa continuar executável no Linux
 mvnw text eol=lf
-mvnw linguist-generated=false

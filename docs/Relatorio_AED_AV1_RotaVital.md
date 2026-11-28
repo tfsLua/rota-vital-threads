@@ -1,7 +1,7 @@
 # Projeto Integrador — AED AV1 — Rota Vital
 
 **Escopo:** Unidade 1 — estruturas básicas do domínio  
-**Linguagens:** C e Java 21  
+**Linguagens:** C e Java 25  
 **Projeto-base:** Rota Vital — Spring Boot
 
 ## 1. Objetivo e delimitação
@@ -102,7 +102,7 @@ A versão C é testada por `estruturas-c/tests/test_av1.c`, compilado pelo `estr
 ### Java e Spring Boot
 
 ```bash
-export JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64
+export JAVA_HOME=/usr/lib/jvm/java-25-openjdk-amd64
 bash ./mvnw test
 bash ./mvnw spring-boot:run
 ```

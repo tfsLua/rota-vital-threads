@@ -46,4 +46,4 @@ cd ..
 ./mvnw test
 ```
 
-A suíte Java inclui os testes anteriores da U1 e Threads II, além de `Unidade2AlgoritmosTest`. O projeto exige JDK 21, conforme o `pom.xml` e o uso de virtual threads já existente na U1/Threads II.
+A suíte Java inclui os testes anteriores da U1 e Threads II, além de `Unidade2AlgoritmosTest`. O projeto exige JDK 25, conforme o `pom.xml` e o uso de virtual threads já existente na U1/Threads II.

@@ -244,7 +244,7 @@ def gerar_pdf(resumo, meta, g_tempo, g_speed, destino):
            Spacer(1, 4),
            P(f"<b>Equipe:</b> {', '.join(EQUIPE)} &nbsp;|&nbsp; <b>Professor:</b> {PROFESSOR} &nbsp;|&nbsp; "
              f"<b>Data:</b> {date.today().strftime('%d/%m/%Y')}", "sub"),
-           P(f"<b>Código:</b> {REPO} (Java 21 + Spring Boot 3)", "sub"), Spacer(1, 6)]
+           P(f"<b>Código:</b> {REPO} (Java 25 + Spring Boot 3)", "sub"), Spacer(1, 6)]
 
     # ---------------- 1. Justificativa
     st.append(P("1. Justificativa", "h1"))
@@ -302,7 +302,7 @@ def gerar_pdf(resumo, meta, g_tempo, g_speed, destino):
         "ordem em que as fatias terminam não altera nada: a resposta paralela é <b>idêntica</b> à sequencial."))
 
     # ---------------- 2. Serviço
-    st.append(P("2. O serviço (Java 21 + Spring Boot)", "h1"))
+    st.append(P("2. O serviço (Java 25 + Spring Boot)", "h1"))
     st.append(P(
         "A operação é um endpoint REST real: a requisição HTTP chega ao <i>CruzamentoController</i> (thread do Tomcat), "
         "que chama o <i>CruzamentoService</i>; este obtém o snapshot do <i>RepositorioDeDados</i> e executa o "
@@ -369,12 +369,12 @@ def gerar_pdf(resumo, meta, g_tempo, g_speed, destino):
 
     # ---------------- 5. Opcional
     if V:
-        st.append(KeepTogether([P("5. Opcional — virtual threads (Java 21) × threads de plataforma", "h1"), P(V)]))
+        st.append(KeepTogether([P("5. Opcional — virtual threads × threads de plataforma", "h1"), P(V)]))
 
     # ---------------- 6. Reproduzir
     st.append(P("6. Como reproduzir", "h1"))
     st.append(P(
-        "./mvnw spring-boot:run &nbsp;&nbsp;&nbsp;&nbsp;# ou rodar RotaVitalApplication pela IDE (Java 21)<br/>"
+        "./mvnw spring-boot:run &nbsp;&nbsp;&nbsp;&nbsp;# ou rodar RotaVitalApplication pela IDE (Java 25)<br/>"
         "python3 scripts/benchmark.py --tamanhos 100000,1000000 --reps " + str(meta.get("reps", 3)) + "<br/>"
         "pip install matplotlib reportlab<br/>"
         "python3 scripts/gerar_relatorio.py --entrada resultados", "code"))

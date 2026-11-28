@@ -169,7 +169,7 @@ public final class MotorCruzamento {
     }
 
     // =====================================================================
-    // Versão 3 (opcional) — VIRTUAL THREADS do Java 21: uma virtual thread
+    // Versão 3 (opcional) — virtual threads: uma virtual thread
     // por fatia. Elas rodam montadas sobre um pool de "carrier threads"
     // (ForkJoinPool com paralelismo = núcleos da máquina).
     // =====================================================================

@@ -61,17 +61,18 @@ public final class EstoqueSangueHash {
 
     /** Remove a primeira bolsa compatível, que é a de menor validade (FEFO). O(8). */
     public Bolsa retirarCompativel(GrupoSanguineo receptor) {
-        Bolsa melhor = null; Balde melhorBalde = null; NoFefo melhorAnterior = null;
+        Bolsa melhor = null;
+        Balde melhorBalde = null;
         for (Balde b : tabela) {
             if (b != null && b.primeiro != null
                     && CompatibilidadeAboRh.compativel(b.grupo, receptor)
                     && (melhor == null || comparar(b.primeiro.bolsa, melhor) < 0)) {
-                melhor = b.primeiro.bolsa; melhorBalde = b; melhorAnterior = null;
+                melhor = b.primeiro.bolsa;
+                melhorBalde = b;
             }
         }
-        if (melhor == null) return null;
-        NoFefo n = melhorAnterior == null ? melhorBalde.primeiro : melhorAnterior.proximo;
-        if (melhorAnterior == null) melhorBalde.primeiro = n.proximo; else melhorAnterior.proximo = n.proximo;
+        if (melhorBalde == null) return null;
+        melhorBalde.primeiro = melhorBalde.primeiro.proximo;
         tamanho--;
         return melhor;
     }
