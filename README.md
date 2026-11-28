@@ -6,7 +6,7 @@ Projeto da disciplina de Algoritmos e Estruturas de Dados / Threads II. Reúne t
 |---|---|---|
 | **Threads II** | Cruzamento requisições × estoque, sequencial e com threads, exposto por uma API Spring Boot | `src/main/java/.../cruzamento`, `servico`, `web`, `scripts/`, `resultados/` |
 | **AV1** | Lista, fila e pilha implementadas à mão, em C e em Java | `estruturas-c/`, `src/main/java/.../estruturas` |
-| **Unidade 2** | Matriz ABO/Rh, índice hash, lista FEFO e roteirização, em C e em Java | `estruturas-c-u2/`, `src/main/java/.../unidade2` |
+| **Unidade 2** | Matriz ABO/Rh, índice hash, lista FEFO, roteirização, busca (sequencial e binária) e ordenação (bolha, seleção, inserção, shell, merge, quick), em C e em Java | `estruturas-c-u2/`, `src/main/java/.../unidade2` |
 
 ## Estrutura
 
@@ -43,6 +43,7 @@ export JAVA_HOME=/usr/lib/jvm/java-25-openjdk-amd64
 bash ./mvnw test                 # testes JUnit (cruzamento, AV1 e Unidade 2)
 (cd estruturas-c && make test)       # AV1 em C
 (cd estruturas-c-u2 && make test)    # Unidade 2 em C
+(cd estruturas-c-u2 && make sanitize) # idem, com AddressSanitizer e UBSan
 ```
 
 ## Threads II — API e benchmark
