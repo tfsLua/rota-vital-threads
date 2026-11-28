@@ -8,3 +8,4 @@ __pycache__/
 .pytest_cache/
 *.pyc
 *.log
+estruturas-c-u2/build/

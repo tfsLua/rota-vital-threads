@@ -39,7 +39,19 @@ Com o servidor Spring Boot em execução, as estruturas Java podem ser consumida
 - `POST` e `GET /api/av1/requisicoes`, `DELETE /api/av1/requisicoes`
 - `POST` e `GET /api/av1/historico`, `DELETE /api/av1/historico`
 
-A AV1 não implementa roteirização, FEFO, hash ou compatibilidade ABO/Rh. Esses algoritmos ficam reservados para a Unidade 2, conforme o enunciado.
+## Unidade 2 — inteligência do Rota Vital
+
+Os quatro algoritmos da U2 (matriz ABO/Rh, índice por hash, lista FEFO e roteirização por vizinho mais próximo) existem em C e Java:
+
+- `estruturas-c-u2/`: implementação em C.
+- `src/main/java/br/com/rotavital/unidade2/`: tradução em Java, com `SistemaRotaVital` integrando hash + compatibilidade + validade + rota.
+- `src/test/java/br/com/rotavital/unidade2/`: testes JUnit.
+- `docs/Relatorio_AED_U2_RotaVital.md`: correspondência C→Java e complexidade.
+
+```bash
+cd estruturas-c-u2 && make test
+cd .. && bash ./mvnw test
+```
 
 ### Publicar no GitHub
 
